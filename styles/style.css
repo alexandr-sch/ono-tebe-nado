@@ -1,7 +1,7 @@
 main {
   display: flex;
   flex-direction: column;
-  gap: 183px;
+
 }
 
 .content-section {
@@ -11,9 +11,9 @@ main {
 
 .header {
   display: grid;
-  grid-template-columns: 1.51fr 2fr 1.5fr;
+  grid-template-columns: 1fr 148px 1fr;
   align-items: center;
-  padding: 92px 51px 89px;
+  padding: 92px 50px 89px;
 }
 
 .header__links-list {
@@ -47,7 +47,7 @@ main {
   display: block;
   justify-self: center;
   align-self: center;
-  width: 140px;
+  width: 148px;
 }
 
 .header__logo-image {
@@ -55,6 +55,7 @@ main {
 }
 
 .address {
+  max-width: 240px;
   font-style: inherit;
 }
 
@@ -113,33 +114,23 @@ main {
 }
 
 .aligned-text_center {
-  line-height: 1;
+  padding-left: 30px;
   text-align: center;
 }
 
 .aligned-text_right {
-  line-height: 1;
+  margin-right: -30px;
   text-align: right;
-}
-
-.letter-spacing-extended {
-  letter-spacing: 60px;
-}
-
-/* Убирает ненужный отступ в конце слова, создаваемый свойством letter-spacing всего элемента */
-
-.remove-spacing {
-  letter-spacing: normal;
 }
 
 .cover__description {
   position: relative;
   z-index: 1;
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
   align-items: center;
-  gap: 78px;
-  padding: 136px 0 0;
+  gap: 0;
+  padding: 106px 0 0;
 }
 
 .cover__description-text {
@@ -169,7 +160,8 @@ main {
 }
 
 .lots {
-  padding: 0 50px;
+  margin-top: 180px;
+  padding: 0 24px;
 }
 
 .lots__heading {
@@ -201,10 +193,11 @@ main {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 30px;
+  gap: 0;
   width: auto;
   height: 100%;
-  padding: 50px 40px;
+  min-height: 596px;
+  padding: 48px 40px;
 }
 
 .card_type_film {
@@ -254,10 +247,11 @@ main {
 }
 
 .about {
+  margin-top: 155px;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   column-gap: 24px;
-  padding: 0 50px;
+  padding: 0 24px;
 }
 
 .about__column {
